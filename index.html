@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parfum Collection</title>
+<style>
+:root{--gold:#c9a45c;--bg:#101010;--card:#1b1b1b;--muted:#b9b3a8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7f3eb;font-family:Arial,Helvetica,sans-serif}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333}
+.logo{font-weight:800;letter-spacing:3px;color:var(--gold)}nav a{color:#eee;text-decoration:none;margin-left:22px;font-size:14px}
+.hero{padding:80px 7%;text-align:center;background:linear-gradient(120deg,#171717,#29231a)}
+.hero p{color:var(--muted);letter-spacing:3px;font-size:12px}.hero h1{font-size:clamp(34px,6vw,62px);margin:12px 0;color:var(--gold);letter-spacing:2px}
+.hero .sub{letter-spacing:0;font-size:16px;line-height:1.6;max-width:620px;margin:0 auto 24px}
+.btn{display:inline-block;background:var(--gold);color:#17130d;padding:13px 22px;text-decoration:none;font-weight:bold;border-radius:3px}
+section{padding:55px 7%}.heading{text-align:center;margin-bottom:30px}.heading h2{color:var(--gold);letter-spacing:2px}.heading p{color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.product{background:var(--card);padding:16px;border:1px solid #333;border-radius:7px}
+.product .photo{height:190px;background:linear-gradient(145deg,#30291f,#111);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:42px;border-radius:4px}
+.product h3{margin:17px 0 7px}.product p{color:var(--muted);font-size:14px;line-height:1.5}.price{color:var(--gold);font-weight:bold;font-size:18px;margin:12px 0}
+.product a{display:block;text-align:center;margin-top:14px}
+.info{background:#171717;text-align:center}.info p{color:var(--muted);line-height:1.7}
+footer{text-align:center;padding:24px;color:#8f8a81;border-top:1px solid #333;font-size:13px}
+@media(max-width:600px){header{padding:18px 5%;flex-direction:column;gap:14px}nav a{margin:0 8px}.hero{padding:60px 6%}section{padding:42px 6%}}
+</style>
+</head>
+<body>
+<header><div class="logo">PARFUM COLLECTION</div><nav><a href="#home">Beranda</a><a href="#katalog">Katalog</a><a href="#kontak">Kontak</a></nav></header>
+<div class="hero" id="home"><p>FRAGRANCE • STYLE • ELEGANCE</p><h1>FIND YOUR SIGNATURE SCENT</h1><div class="sub">Temukan aroma favoritmu dari koleksi parfum pilihan kami. Lihat katalog dan pesan langsung melalui WhatsApp.</div><a class="btn" href="#katalog">LIHAT KATALOG</a></div>
+<section id="katalog"><div class="heading"><h2>KOLEKSI PARFUM</h2><p>Pilih parfum favoritmu dan hubungi kami untuk pemesanan.</p></div>
+<div class="products">
+<article class="product"><div class="photo">✦</div><h3>YSL Libre</h3><p>Ukuran 100 ml · Kondisi dan ketersediaan silakan konfirmasi.</p><div class="price">Rp2.300.000</div><a class="btn order" data-product="YSL Libre" href="#">PESAN VIA WHATSAPP</a></article>
+<article class="product"><div class="photo">✦</div><h3>Bleu de Chanel</h3><p>Ukuran 100 ml · Kondisi dan ketersediaan silakan konfirmasi.</p><div class="price">Rp2.000.000</div><a class="btn order" data-product="Bleu de Chanel" href="#">PESAN VIA WHATSAPP</a></article>
+<article class="product"><div class="photo">✦</div><h3>Marc Jacobs</h3><p>Ukuran 100 ml · Kondisi dan ketersediaan silakan konfirmasi.</p><div class="price">Rp1.500.000</div><a class="btn order" data-product="Marc Jacobs" href="#">PESAN VIA WHATSAPP</a></article>
+</div></section>
+<section class="info" id="kontak"><div class="heading"><h2>PEMESANAN MUDAH</h2><p>Hubungi admin untuk cek stok, detail produk, dan ongkos kirim.</p></div><p>WhatsApp: <strong>GANTI DENGAN NOMOR WHATSAPP TOKO</strong><br>Instagram: GANTI DENGAN AKUN INSTAGRAM TOKO</p></section>
+<footer>© 2026 PARFUM COLLECTION · Katalog online</footer>
+<script>
+/* GANTI angka di bawah dengan nomor WhatsApp toko, format 62 tanpa + atau 0 di depan. */
+const nomorWhatsApp = "628xxxxxxxxxx";
+document.querySelectorAll(".order").forEach(tombol=>{
+  const produk=tombol.dataset.product;
+  tombol.href="https://wa.me/"+nomorWhatsApp+"?text="+encodeURIComponent("Halo, saya ingin bertanya dan memesan "+produk+". Apakah masih tersedia?");
+});
+</script>
+</body>
+</html>
